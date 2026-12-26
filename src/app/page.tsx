@@ -98,7 +98,7 @@ export default function GudangTasApp() {
         {profile.role === 'USER' ? (
           <UserView profile={profile} products={products} requests={requests} onSuccess={showToast} />
         ) : (
-          <AdminView profile={profile} requests={requests} onSuccess={showToast} />
+          <AdminView profile={profile} products={products} requests={requests} onSuccess={showToast} />
         )}
       </main>
     </div>
